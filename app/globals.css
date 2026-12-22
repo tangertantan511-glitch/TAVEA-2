@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #f8f5f0;
+  --text-maroon: #3a1319;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-maroon);
+  -webkit-font-smoothing: antialiased;
+}
