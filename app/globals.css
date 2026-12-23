@@ -30,3 +30,18 @@ body {
   background-size: 200% 200%;
   animation: taveaGlow 16s ease infinite;
 }
+@keyframes taveaShine {
+  0%, 100% {
+    transform: translate(-12%, -10%) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate(12%, 10%) scale(1.12);
+    opacity: 0.9;
+  }
+}
+.tavea-hero-shine {
+  background: radial-gradient(circle at 20% 25%, rgba(248, 245, 240, 0.22), transparent 45%),
+              radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.22), transparent 50%);
+  animation: taveaShine 10s ease-in-out infinite;
+}
