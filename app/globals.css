@@ -12,3 +12,21 @@ body {
   color: var(--text-maroon);
   -webkit-font-smoothing: antialiased;
 }
+@keyframes taveaGlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.tavea-hero-bg {
+  background: radial-gradient(circle at 20% 20%, rgba(120, 35, 50, 0.16), transparent 45%),
+              radial-gradient(circle at 80% 30%, rgba(198, 162, 99, 0.18), transparent 45%),
+              linear-gradient(120deg, #faf6f0, #f3e9dc, #faf6f0);
+  background-size: 200% 200%;
+  animation: taveaGlow 16s ease infinite;
+}
