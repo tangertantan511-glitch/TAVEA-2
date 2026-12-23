@@ -240,6 +240,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="max-w-6xl mx-auto w-full px-4 pt-8 pb-6 sm:pt-12 sm:pb-10">
         <div className="relative overflow-hidden rounded-3xl bg-maroon text-cream p-7 sm:p-12 shadow-xl">
+          <div className="absolute inset-0 tavea-hero-shine pointer-events-none" />
           <div className="absolute -left-16 -top-16 w-64 h-64 rounded-full bg-maroon-light/40 blur-2xl pointer-events-none" />
           <div className="absolute -right-12 -bottom-16 w-56 h-56 rounded-full bg-cream/10 blur-2xl pointer-events-none" />
 
